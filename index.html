@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>YUG | KEEP . PROTECT . REIMAGINE</title>
+  <link rel="stylesheet" href="./CSS/styles.css">
+
+  <!-- Reliable audio preloading (runs early, no console warnings) -->
+  <script>
+    (function preloadSounds() {
+      const soundFiles = [
+        'sound/type.mp3',
+        'd:\Yug\PR\Yug-Universe\sound\confirm.mp3',
+        'sound/hover.mp3'
+      ];
+      
+      soundFiles.forEach(src => {
+        const audio = new Audio();
+        audio.src = src;
+        audio.preload = 'auto';
+        audio.load(); // Start fetching immediately
+      });
+    })();
+  </script>
+</head>
+<body class="crt">
+
+  <canvas id="bgCanvas"></canvas>
+  <div class="custom-cursor" id="cursor"></div>
+
+  <div class="loader" id="loader">
+    <div class="console-text" id="console"></div>
+  </div>
+
+  <div class="container">
+    <h1 class="glitch" data-text="YUG">YUG</h1>
+    <p class="subtitle">KEEP . PROTECT . REIMAGINE</p>
+
+    <div class="section">
+      <h2>01 KEEP</h2>
+      <p>Yug is the genesis code — an eternal narrative waiting for dreamers to awaken it. Silence guards the fragments across infinite timelines.</p>
+      <div class="hold" data-target="keep">CLICK & HOLD TO UNLOCK FRAGMENT</div>
+      <div class="fragment" id="keep"></div>
+    </div>
+
+    <div class="section">
+      <h2>02 PROTECT</h2>
+      <p>Fractured nodes clash in the void. Only the unbreakable shield endures — woven from code, guarded by collective will. You are the firewall.</p>
+      <div class="hold" data-target="protect">HOLD TO REVEAL SHIELD PROTOCOL</div>
+      <div class="fragment" id="protect"></div>
+    </div>
+
+    <div class="section">
+      <h2>03 REIMAGINE</h2>
+      <p>Shatter the legacy grid. Compile the impossible. What was erased will be reborn brighter. The singularity is not arriving — it is being written now.</p>
+      <p>Contact: hello@yugverse.com</p>
+      <a href="#" style="color:var(--neon); text-decoration:none; font-size: clamp(1.3rem, 3vw, 1.7rem); margin:4vh 0; display:inline-block;">DOWNLOAD GENESIS MANIFESTO →</a>
+      <div class="hold" data-target="reimagine">HOLD TO INITIATE REBUILD</div>
+      <div class="fragment" id="reimagine"></div>
+    </div>
+
+    <footer>
+      <div class="ascension"></div>
+      <p>© 2026 YUGVERSE | HTTPS://YUGVERSE.INIT | ORIGIN NODE → INFINITE NODES</p>
+    </footer>
+  </div>
+
+  <script src="./JS/script.js"></script>
+</body>
+</html>
